@@ -5,7 +5,7 @@
 <a href="https://discord.gg/4jkGEXTX3n"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://www.youtube.com/channel/UCsoENTk0qZGBaIsxh2XhhYA"><img src="https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://www.tiktok.com/@dmodz_"><img src="https://img.shields.io/badge/TikTok-@dmodz__-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-<a href="https://dalysmodz.github.io"><img src="https://img.shields.io/badge/Website-dalysmodz.github.io-ff2a6d?style=for-the-badge" alt="Website"></a>
+<a href="https://dmodz.com"><img src="https://img.shields.io/badge/Website-dmodz.com-ff2a6d?style=for-the-badge" alt="Website"></a>
 </p>
 
 ### 👋 DModz: FiveM scripts and custom MLOs
